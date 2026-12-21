@@ -8,14 +8,16 @@ Run with `./run_all.sh`. Re-running it regenerates every artefact and repeats ev
 |---|---|---|---|
 | 1 | Workbook recalculates with zero formula errors | **PASS**: 5,601 formulas, 0 errors (LibreOffice) | `recalc_result.json` |
 | 2 | NPV, EIRR and BCR recomputed independently in Python from raw inputs and compared with the workbook, for all options and all 9 sensitivity scenarios, plus switching values and debt service | **PASS**: 72/72 within 1e-6 | `independent_check_results.md` |
-| 3 | Key figures match across workbook, documents, README and issues log (budget by year and component, results, sensitivities, affordability, monitoring KPIs); figures.json matches a fresh workbook read | **PASS**: part of 221/221 | `consistency_check_results.md` |
-| 4 | All simulated data labelled (monitoring tables, figures, chart titles, workbook sheets, cover, footer) | **PASS**: part of 221/221 | `consistency_check_results.md` |
+| 3 | Key figures match across workbook, documents, README and issues log (budget by year and component, results, sensitivities, affordability, monitoring KPIs); figures.json matches a fresh workbook read | **PASS**: part of 238/238 | `consistency_check_results.md` |
+| 4 | All simulated data labelled (monitoring tables, figures, chart titles, workbook sheets, cover, footer) | **PASS**: part of 238/238 | `consistency_check_results.md` |
 | 5 | Disclaimer on every cover, every footer and every sheet; no invented project IDs or credit numbers; no logos (images are analyst charts only) | **PASS** | `consistency_check_results.md` |
 | 6 | Every cited source ID exists in `research/sources.md` | **PASS** | `consistency_check_results.md` |
 | 7 | `concept-note.md` unchanged (SHA-256 frozen) | **PASS** | `concept_note.sha256` |
 | 8 | Documents rendered to PDF and every page inspected visually | **PASS after fixes** (see below) | `docs/pdf/` |
 | 9 | Citation-to-claim audit | **PARTIAL**: supported by search extracts, primary text not read (see below) | this file |
 | 10 | Checker sensitivity (mutation test): a deliberately altered ENPV in figures.json | **Detected** (2 failures raised) | run log |
+| 11 | Power BI pack: every monitoring, KPI and procurement row labelled SIMULATED; ENPV recomputed from the CSVs with the DAX discounting logic matches the model for A, B and C at 10% and 6%; absorption matches the dashboard; the builder also asserts that every year's cost, benefit and net flow and the budget totals match | **PASS**: 17 checks, part of 238/238 | `consistency_check_results.md` |
+| 12 | Power BI preview pages (5) rendered and inspected visually | **PASS after fixes**: clipped axis labels, a legend over bars, status tags colliding with card titles, an unreadable schedule (moved to its own page) | `powerbi/preview/` |
 
 Page counts: Appraisal Report 16 (target 15–20), Implementation Plan 6, Dashboard 1, Monitoring Report 5 (target 5–7).
 

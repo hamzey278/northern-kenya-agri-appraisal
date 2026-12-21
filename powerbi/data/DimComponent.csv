@@ -1,0 +1,7 @@
+ComponentKey,Component,SortOrder
+b_crop,Crop matching grants,1
+b_irr,Irrigation,2
+b_liv,Livestock and pastoral,3
+b_cap,Capacity building,4
+b_pm,Project management and M&E,5
+b_cont,Contingencies,6

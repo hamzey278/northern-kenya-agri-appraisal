@@ -1,0 +1,24 @@
+Component,Task,StartQuarter,DurationQuarters,EndQuarter,Responsible,IsStageGate
+0,"Stage gate 0: effectiveness, PCU staffed, ESMF/SEP/LMP adopted",1,2,2,PCU / National Treasury,Yes
+1,Baseline survey and M&E system,1,3,3,PCU M&E,No
+1,Security and conflict-sensitivity assessment (all counties),1,2,2,PCU Security / Counties,No
+1,"Duplication mapping with DRIVE, FLLoCA, NAVCDP and HSNP",1,2,2,PCU / State Depts,No
+2,"Irrigation: feasibility, designs, ESIAs (batch 1)",1,4,4,Irrigation Engineer,No
+2,"Irrigation: land/water-rights agreements, FPIC (batch 1)",2,4,5,Social Specialist / Counties,No
+2,Irrigation works batch 1 (5 schemes),4,5,8,Contractors / County Irrigation,No
+2,Irrigation: feasibility and designs (batch 2),4,4,7,Irrigation Engineer,No
+2,Irrigation works batch 2 (7 schemes),8,5,12,Contractors,No
+2,Irrigation works batch 3 (6 schemes),12,5,16,Contractors,No
+2,"WUA formation, O&M plans, fee systems",3,16,18,County Irrigation / WUAs,No
+1,Crop: targeting and registration (HSNP registry link),2,2,3,County Agriculture,No
+1,Crop: matching-grant rounds (4 seasons),3,14,16,County Agriculture / PCU,No
+3,Livestock: vaccination campaigns and CAHW network,2,17,18,County Veterinary,No
+3,Livestock: fodder banks and water points,4,12,15,County Livestock,No
+3,Livestock: market linkage and holding grounds,6,12,17,County Livestock / Traders,No
+4,"Farmer field schools (20,000 farmers)",3,16,18,County Extension,No
+4,Staff and CAHW training (800),2,14,15,PCU / Training institutes,No
+5,Stage gate 1: mid-term review,10,1,10,PCU / Financier,Yes
+5,Third-party monitoring (quarterly),3,18,20,TPM agent,No
+5,Stage gate 2: scale-up decision for batch 3 and counties,11,1,11,Steering Committee,Yes
+5,Impact survey and completion report,18,3,20,PCU M&E,No
+5,"Stage gate 3: closing, O&M handover to counties",20,1,20,Counties / PCU,Yes

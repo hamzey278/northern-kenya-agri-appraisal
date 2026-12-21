@@ -170,6 +170,34 @@ h = hashlib.sha256(open(os.path.join(ROOT, "concept-note.md"), "rb").read()).hex
 frozen = open(os.path.join(ROOT, "verification", "concept_note.sha256")).read().split()[0]
 check("concept-note.md unchanged since freeze", h == frozen, h[:12])
 
+# ---------------------------------------------------------------- 7. Power BI pack
+import csv as _csv
+PBD = os.path.join(ROOT, "powerbi", "data")
+_rows = lambda n: list(_csv.DictReader(open(os.path.join(PBD, n), encoding="utf-8")))
+_mon = _rows("FactMonitoring.csv")
+check("[PBI] every monitoring actual row has DataStatus SIMULATED",
+      all(r["DataStatus"] == "SIMULATED" for r in _mon if r["ActualUSDm"] != ""))
+check("[PBI] KPI and procurement rows labelled SIMULATED",
+      all(r["DataStatus"] == "SIMULATED" for r in _rows("FactKPI.csv") + _rows("FactProcurement.csv")))
+_cf, _yr = _rows("FactCashFlow.csv"), {r["Year"]: int(r["ProjectYear"]) for r in _rows("DimYear.csv")}
+for _o in "ABC":
+    for _rate, _key in ((0.10, "npv"), (0.06, "npv_low")):
+        _v = sum(float(r["EconomicNetUSDm"]) / (1 + _rate) ** _yr[r["Year"]] for r in _cf if r["OptionKey"] == _o)
+        check(f"[PBI] ENPV {_o} at {_rate:.0%} recomputed from CSV matches model", abs(_v - F["results"][_o][_key]) < 1e-4,
+              f"{_v:.4f}")
+_res = {r["OptionKey"]: r for r in _rows("FactResults.csv")}
+check("[PBI] FactResults ENPV B matches model", abs(float(_res["B"]["ENPV10USDm"]) - F["results"]["B"]["npv"]) < 1e-4)
+_p = sum(float(r["PlannedUSDm"]) for r in _mon if int(r["QuarterKey"]) <= 6)
+_a = sum(float(r["ActualUSDm"]) for r in _mon if r["ActualUSDm"] != "")
+check("[PBI] absorption recomputed from CSV matches dashboard", abs(_a / _p - F["dash"]["abs"]) < 1e-6, f"{_a / _p:.4f}")
+for _n in ("page1_appraisal_overview", "page2_sensitivity_cashflow", "page3_monitoring_q6", "page4_risk_procurement",
+           "page5_implementation_schedule"):
+    check(f"[PBI] preview {_n}.png exists", os.path.exists(os.path.join(ROOT, "powerbi", "preview", _n + ".png")))
+_th = json.load(open(os.path.join(ROOT, "powerbi", "theme.json")))
+check("[PBI] theme.json has 8 data colours and RAG colours", len(_th["dataColors"]) == 8 and all(k in _th for k in ("good", "neutral", "bad")))
+_pbr = open(os.path.join(ROOT, "powerbi", "README.md")).read()
+check("[PBI] README carries disclaimer and SIMULATED notice", "not an approved or funded World Bank project" in _pbr and "SIMULATED" in _pbr)
+
 # ---------------------------------------------------------------- report
 out = os.path.join(ROOT, "verification", "consistency_check_results.md")
 fails = [r for r in results if not r[1]]

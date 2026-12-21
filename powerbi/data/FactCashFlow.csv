@@ -1,0 +1,601 @@
+OptionKey,Year,Line,Type,FinancialUSDm,EconomicNetUSDm
+A,2027,Investment (excl. price contingency),Cost,6.95,-6.255
+A,2027,Counterpart funding,Cost,0.5,-0.45
+A,2027,O&M irrigation,Cost,0,0.0
+A,2027,O&M livestock services,Cost,0,0.0
+A,2027,Post-project recurrent,Cost,0,0.0
+A,2027,Equipment replacement,Cost,0,0.0
+A,2027,Irrigation benefits,Benefit,0,0
+A,2027,Crop benefits,Benefit,0,0
+A,2027,Livestock benefits,Benefit,0,0
+A,2027,Residual value,Benefit,0,0
+A,2028,Investment (excl. price contingency),Cost,13,-11.7
+A,2028,Counterpart funding,Cost,0.5,-0.45
+A,2028,O&M irrigation,Cost,0,0.0
+A,2028,O&M livestock services,Cost,0,0.0
+A,2028,Post-project recurrent,Cost,0,0.0
+A,2028,Equipment replacement,Cost,0,0.0
+A,2028,Irrigation benefits,Benefit,0,0
+A,2028,Crop benefits,Benefit,0.09,0.09
+A,2028,Livestock benefits,Benefit,0,0
+A,2028,Residual value,Benefit,0,0
+A,2029,Investment (excl. price contingency),Cost,14.45,-13.005
+A,2029,Counterpart funding,Cost,0.5,-0.45
+A,2029,O&M irrigation,Cost,0.09,-0.081
+A,2029,O&M livestock services,Cost,0,0.0
+A,2029,Post-project recurrent,Cost,0,0.0
+A,2029,Equipment replacement,Cost,0,0.0
+A,2029,Irrigation benefits,Benefit,0.10125,0.10125
+A,2029,Crop benefits,Benefit,0.36,0.36
+A,2029,Livestock benefits,Benefit,0,0
+A,2029,Residual value,Benefit,0,0
+A,2030,Investment (excl. price contingency),Cost,12.5,-11.25
+A,2030,Counterpart funding,Cost,0.5,-0.45
+A,2030,O&M irrigation,Cost,0.27,-0.243
+A,2030,O&M livestock services,Cost,0,0.0
+A,2030,Post-project recurrent,Cost,0,0.0
+A,2030,Equipment replacement,Cost,0,0.0
+A,2030,Irrigation benefits,Benefit,0.405,0.405
+A,2030,Crop benefits,Benefit,0.72,0.72
+A,2030,Livestock benefits,Benefit,0,0
+A,2030,Residual value,Benefit,0,0
+A,2031,Investment (excl. price contingency),Cost,3.1,-2.79
+A,2031,Counterpart funding,Cost,0.5,-0.45
+A,2031,O&M irrigation,Cost,0.45,-0.405
+A,2031,O&M livestock services,Cost,0,0.0
+A,2031,Post-project recurrent,Cost,0,0.0
+A,2031,Equipment replacement,Cost,0,0.0
+A,2031,Irrigation benefits,Benefit,0.91125,0.91125
+A,2031,Crop benefits,Benefit,1.08,1.08
+A,2031,Livestock benefits,Benefit,0,0
+A,2031,Residual value,Benefit,0,0
+A,2032,Investment (excl. price contingency),Cost,0,0.0
+A,2032,Counterpart funding,Cost,0,0.0
+A,2032,O&M irrigation,Cost,0.45,-0.405
+A,2032,O&M livestock services,Cost,0,0.0
+A,2032,Post-project recurrent,Cost,0.2,-0.18
+A,2032,Equipment replacement,Cost,0,0.0
+A,2032,Irrigation benefits,Benefit,1.4175,1.4175
+A,2032,Crop benefits,Benefit,1.134,1.134
+A,2032,Livestock benefits,Benefit,0,0
+A,2032,Residual value,Benefit,0,0
+A,2033,Investment (excl. price contingency),Cost,0,0.0
+A,2033,Counterpart funding,Cost,0,0.0
+A,2033,O&M irrigation,Cost,0.45,-0.405
+A,2033,O&M livestock services,Cost,0,0.0
+A,2033,Post-project recurrent,Cost,0.2,-0.18
+A,2033,Equipment replacement,Cost,0,0.0
+A,2033,Irrigation benefits,Benefit,1.8225,1.8225
+A,2033,Crop benefits,Benefit,1.0206,1.0206
+A,2033,Livestock benefits,Benefit,0,0
+A,2033,Residual value,Benefit,0,0
+A,2034,Investment (excl. price contingency),Cost,0,0.0
+A,2034,Counterpart funding,Cost,0,0.0
+A,2034,O&M irrigation,Cost,0.45,-0.405
+A,2034,O&M livestock services,Cost,0,0.0
+A,2034,Post-project recurrent,Cost,0.2,-0.18
+A,2034,Equipment replacement,Cost,0,0.0
+A,2034,Irrigation benefits,Benefit,2.025,2.025
+A,2034,Crop benefits,Benefit,0.91854,0.91854
+A,2034,Livestock benefits,Benefit,0,0
+A,2034,Residual value,Benefit,0,0
+A,2035,Investment (excl. price contingency),Cost,0,0.0
+A,2035,Counterpart funding,Cost,0,0.0
+A,2035,O&M irrigation,Cost,0.45,-0.405
+A,2035,O&M livestock services,Cost,0,0.0
+A,2035,Post-project recurrent,Cost,0.2,-0.18
+A,2035,Equipment replacement,Cost,0,0.0
+A,2035,Irrigation benefits,Benefit,2.025,2.025
+A,2035,Crop benefits,Benefit,0.826686,0.826686
+A,2035,Livestock benefits,Benefit,0,0
+A,2035,Residual value,Benefit,0,0
+A,2036,Investment (excl. price contingency),Cost,0,0.0
+A,2036,Counterpart funding,Cost,0,0.0
+A,2036,O&M irrigation,Cost,0.45,-0.405
+A,2036,O&M livestock services,Cost,0,0.0
+A,2036,Post-project recurrent,Cost,0.2,-0.18
+A,2036,Equipment replacement,Cost,0,0.0
+A,2036,Irrigation benefits,Benefit,2.025,2.025
+A,2036,Crop benefits,Benefit,0.744017,0.744017
+A,2036,Livestock benefits,Benefit,0,0
+A,2036,Residual value,Benefit,0,0
+A,2037,Investment (excl. price contingency),Cost,0,0.0
+A,2037,Counterpart funding,Cost,0,0.0
+A,2037,O&M irrigation,Cost,0.45,-0.405
+A,2037,O&M livestock services,Cost,0,0.0
+A,2037,Post-project recurrent,Cost,0.2,-0.18
+A,2037,Equipment replacement,Cost,0,0.0
+A,2037,Irrigation benefits,Benefit,2.025,2.025
+A,2037,Crop benefits,Benefit,0.669616,0.669616
+A,2037,Livestock benefits,Benefit,0,0
+A,2037,Residual value,Benefit,0,0
+A,2038,Investment (excl. price contingency),Cost,0,0.0
+A,2038,Counterpart funding,Cost,0,0.0
+A,2038,O&M irrigation,Cost,0.45,-0.405
+A,2038,O&M livestock services,Cost,0,0.0
+A,2038,Post-project recurrent,Cost,0.2,-0.18
+A,2038,Equipment replacement,Cost,0,0.0
+A,2038,Irrigation benefits,Benefit,2.025,2.025
+A,2038,Crop benefits,Benefit,0.602654,0.602654
+A,2038,Livestock benefits,Benefit,0,0
+A,2038,Residual value,Benefit,0,0
+A,2039,Investment (excl. price contingency),Cost,0,0.0
+A,2039,Counterpart funding,Cost,0,0.0
+A,2039,O&M irrigation,Cost,0.45,-0.405
+A,2039,O&M livestock services,Cost,0,0.0
+A,2039,Post-project recurrent,Cost,0.2,-0.18
+A,2039,Equipment replacement,Cost,3,-2.7
+A,2039,Irrigation benefits,Benefit,2.025,2.025
+A,2039,Crop benefits,Benefit,0.542389,0.542389
+A,2039,Livestock benefits,Benefit,0,0
+A,2039,Residual value,Benefit,0,0
+A,2040,Investment (excl. price contingency),Cost,0,0.0
+A,2040,Counterpart funding,Cost,0,0.0
+A,2040,O&M irrigation,Cost,0.45,-0.405
+A,2040,O&M livestock services,Cost,0,0.0
+A,2040,Post-project recurrent,Cost,0.2,-0.18
+A,2040,Equipment replacement,Cost,0,0.0
+A,2040,Irrigation benefits,Benefit,2.025,2.025
+A,2040,Crop benefits,Benefit,0.48815,0.48815
+A,2040,Livestock benefits,Benefit,0,0
+A,2040,Residual value,Benefit,0,0
+A,2041,Investment (excl. price contingency),Cost,0,0.0
+A,2041,Counterpart funding,Cost,0,0.0
+A,2041,O&M irrigation,Cost,0.45,-0.405
+A,2041,O&M livestock services,Cost,0,0.0
+A,2041,Post-project recurrent,Cost,0.2,-0.18
+A,2041,Equipment replacement,Cost,0,0.0
+A,2041,Irrigation benefits,Benefit,2.025,2.025
+A,2041,Crop benefits,Benefit,0.439335,0.439335
+A,2041,Livestock benefits,Benefit,0,0
+A,2041,Residual value,Benefit,0,0
+A,2042,Investment (excl. price contingency),Cost,0,0.0
+A,2042,Counterpart funding,Cost,0,0.0
+A,2042,O&M irrigation,Cost,0.45,-0.405
+A,2042,O&M livestock services,Cost,0,0.0
+A,2042,Post-project recurrent,Cost,0.2,-0.18
+A,2042,Equipment replacement,Cost,0,0.0
+A,2042,Irrigation benefits,Benefit,2.025,2.025
+A,2042,Crop benefits,Benefit,0.395401,0.395401
+A,2042,Livestock benefits,Benefit,0,0
+A,2042,Residual value,Benefit,0,0
+A,2043,Investment (excl. price contingency),Cost,0,0.0
+A,2043,Counterpart funding,Cost,0,0.0
+A,2043,O&M irrigation,Cost,0.45,-0.405
+A,2043,O&M livestock services,Cost,0,0.0
+A,2043,Post-project recurrent,Cost,0.2,-0.18
+A,2043,Equipment replacement,Cost,0,0.0
+A,2043,Irrigation benefits,Benefit,2.025,2.025
+A,2043,Crop benefits,Benefit,0.355861,0.355861
+A,2043,Livestock benefits,Benefit,0,0
+A,2043,Residual value,Benefit,0,0
+A,2044,Investment (excl. price contingency),Cost,0,0.0
+A,2044,Counterpart funding,Cost,0,0.0
+A,2044,O&M irrigation,Cost,0.45,-0.405
+A,2044,O&M livestock services,Cost,0,0.0
+A,2044,Post-project recurrent,Cost,0.2,-0.18
+A,2044,Equipment replacement,Cost,0,0.0
+A,2044,Irrigation benefits,Benefit,2.025,2.025
+A,2044,Crop benefits,Benefit,0.320275,0.320275
+A,2044,Livestock benefits,Benefit,0,0
+A,2044,Residual value,Benefit,0,0
+A,2045,Investment (excl. price contingency),Cost,0,0.0
+A,2045,Counterpart funding,Cost,0,0.0
+A,2045,O&M irrigation,Cost,0.45,-0.405
+A,2045,O&M livestock services,Cost,0,0.0
+A,2045,Post-project recurrent,Cost,0.2,-0.18
+A,2045,Equipment replacement,Cost,0,0.0
+A,2045,Irrigation benefits,Benefit,2.025,2.025
+A,2045,Crop benefits,Benefit,0.288248,0.288248
+A,2045,Livestock benefits,Benefit,0,0
+A,2045,Residual value,Benefit,0,0
+A,2046,Investment (excl. price contingency),Cost,0,0.0
+A,2046,Counterpart funding,Cost,0,0.0
+A,2046,O&M irrigation,Cost,0.45,-0.405
+A,2046,O&M livestock services,Cost,0,0.0
+A,2046,Post-project recurrent,Cost,0.2,-0.18
+A,2046,Equipment replacement,Cost,0,0.0
+A,2046,Irrigation benefits,Benefit,2.025,2.025
+A,2046,Crop benefits,Benefit,0.259423,0.259423
+A,2046,Livestock benefits,Benefit,0,0
+A,2046,Residual value,Benefit,3,3
+B,2027,Investment (excl. price contingency),Cost,6.277343,-5.649609
+B,2027,Counterpart funding,Cost,0.5,-0.45
+B,2027,O&M irrigation,Cost,0,0.0
+B,2027,O&M livestock services,Cost,0,0.0
+B,2027,Post-project recurrent,Cost,0,0.0
+B,2027,Equipment replacement,Cost,0,0.0
+B,2027,Irrigation benefits,Benefit,0,0
+B,2027,Crop benefits,Benefit,0,0
+B,2027,Livestock benefits,Benefit,0,0
+B,2027,Residual value,Benefit,0,0
+B,2028,Investment (excl. price contingency),Cost,11.719686,-10.547717
+B,2028,Counterpart funding,Cost,0.5,-0.45
+B,2028,O&M irrigation,Cost,0,0.0
+B,2028,O&M livestock services,Cost,0,0.0
+B,2028,Post-project recurrent,Cost,0,0.0
+B,2028,Equipment replacement,Cost,0,0.0
+B,2028,Irrigation benefits,Benefit,0,0
+B,2028,Crop benefits,Benefit,0.162,0.162
+B,2028,Livestock benefits,Benefit,0.1925,0.1925
+B,2028,Residual value,Benefit,0,0
+B,2029,Investment (excl. price contingency),Cost,14.116763,-12.705087
+B,2029,Counterpart funding,Cost,0.5,-0.45
+B,2029,O&M irrigation,Cost,0.0825,-0.07425
+B,2029,O&M livestock services,Cost,0,0.0
+B,2029,Post-project recurrent,Cost,0,0.0
+B,2029,Equipment replacement,Cost,0,0.0
+B,2029,Irrigation benefits,Benefit,0.143437,0.143437
+B,2029,Crop benefits,Benefit,0.648,0.648
+B,2029,Livestock benefits,Benefit,0.77,0.77
+B,2029,Residual value,Benefit,0,0
+B,2030,Investment (excl. price contingency),Cost,12.361208,-11.125087
+B,2030,Counterpart funding,Cost,0.5,-0.45
+B,2030,O&M irrigation,Cost,0.21,-0.189
+B,2030,O&M livestock services,Cost,0,0.0
+B,2030,Post-project recurrent,Cost,0,0.0
+B,2030,Equipment replacement,Cost,0,0.0
+B,2030,Irrigation benefits,Benefit,0.487687,0.487687
+B,2030,Crop benefits,Benefit,1.35,1.35
+B,2030,Livestock benefits,Benefit,1.5785,1.5785
+B,2030,Residual value,Benefit,0,0
+B,2031,Investment (excl. price contingency),Cost,3.025,-2.7225
+B,2031,Counterpart funding,Cost,0.5,-0.45
+B,2031,O&M irrigation,Cost,0.315,-0.2835
+B,2031,O&M livestock services,Cost,0,0.0
+B,2031,Post-project recurrent,Cost,0,0.0
+B,2031,Equipment replacement,Cost,0,0.0
+B,2031,Irrigation benefits,Benefit,1.004063,1.004063
+B,2031,Crop benefits,Benefit,2.106,2.106
+B,2031,Livestock benefits,Benefit,2.387,2.387
+B,2031,Residual value,Benefit,0,0
+B,2032,Investment (excl. price contingency),Cost,0,0.0
+B,2032,Counterpart funding,Cost,0,0.0
+B,2032,O&M irrigation,Cost,0.315,-0.2835
+B,2032,O&M livestock services,Cost,0.22,-0.198
+B,2032,Post-project recurrent,Cost,0.35,-0.315
+B,2032,Equipment replacement,Cost,0,0.0
+B,2032,Irrigation benefits,Benefit,1.520438,1.520438
+B,2032,Crop benefits,Benefit,2.2356,2.2356
+B,2032,Livestock benefits,Benefit,2.6334,2.6334
+B,2032,Residual value,Benefit,0,0
+B,2033,Investment (excl. price contingency),Cost,0,0.0
+B,2033,Counterpart funding,Cost,0,0.0
+B,2033,O&M irrigation,Cost,0.315,-0.2835
+B,2033,O&M livestock services,Cost,0.22,-0.198
+B,2033,Post-project recurrent,Cost,0.35,-0.315
+B,2033,Equipment replacement,Cost,0,0.0
+B,2033,Irrigation benefits,Benefit,1.893375,1.893375
+B,2033,Crop benefits,Benefit,2.01204,2.01204
+B,2033,Livestock benefits,Benefit,2.50173,2.50173
+B,2033,Residual value,Benefit,0,0
+B,2034,Investment (excl. price contingency),Cost,0,0.0
+B,2034,Counterpart funding,Cost,0,0.0
+B,2034,O&M irrigation,Cost,0.315,-0.2835
+B,2034,O&M livestock services,Cost,0.22,-0.198
+B,2034,Post-project recurrent,Cost,0.35,-0.315
+B,2034,Equipment replacement,Cost,0,0.0
+B,2034,Irrigation benefits,Benefit,2.0655,2.0655
+B,2034,Crop benefits,Benefit,1.810836,1.810836
+B,2034,Livestock benefits,Benefit,2.376644,2.376644
+B,2034,Residual value,Benefit,0,0
+B,2035,Investment (excl. price contingency),Cost,0,0.0
+B,2035,Counterpart funding,Cost,0,0.0
+B,2035,O&M irrigation,Cost,0.315,-0.2835
+B,2035,O&M livestock services,Cost,0.22,-0.198
+B,2035,Post-project recurrent,Cost,0.35,-0.315
+B,2035,Equipment replacement,Cost,0,0.0
+B,2035,Irrigation benefits,Benefit,2.0655,2.0655
+B,2035,Crop benefits,Benefit,1.629752,1.629752
+B,2035,Livestock benefits,Benefit,2.257811,2.257811
+B,2035,Residual value,Benefit,0,0
+B,2036,Investment (excl. price contingency),Cost,0,0.0
+B,2036,Counterpart funding,Cost,0,0.0
+B,2036,O&M irrigation,Cost,0.315,-0.2835
+B,2036,O&M livestock services,Cost,0.22,-0.198
+B,2036,Post-project recurrent,Cost,0.35,-0.315
+B,2036,Equipment replacement,Cost,0,0.0
+B,2036,Irrigation benefits,Benefit,2.0655,2.0655
+B,2036,Crop benefits,Benefit,1.466777,1.466777
+B,2036,Livestock benefits,Benefit,2.144921,2.144921
+B,2036,Residual value,Benefit,0,0
+B,2037,Investment (excl. price contingency),Cost,0,0.0
+B,2037,Counterpart funding,Cost,0,0.0
+B,2037,O&M irrigation,Cost,0.315,-0.2835
+B,2037,O&M livestock services,Cost,0.22,-0.198
+B,2037,Post-project recurrent,Cost,0.35,-0.315
+B,2037,Equipment replacement,Cost,0,0.0
+B,2037,Irrigation benefits,Benefit,2.0655,2.0655
+B,2037,Crop benefits,Benefit,1.320099,1.320099
+B,2037,Livestock benefits,Benefit,2.037675,2.037675
+B,2037,Residual value,Benefit,0,0
+B,2038,Investment (excl. price contingency),Cost,0,0.0
+B,2038,Counterpart funding,Cost,0,0.0
+B,2038,O&M irrigation,Cost,0.315,-0.2835
+B,2038,O&M livestock services,Cost,0.22,-0.198
+B,2038,Post-project recurrent,Cost,0.35,-0.315
+B,2038,Equipment replacement,Cost,0,0.0
+B,2038,Irrigation benefits,Benefit,2.0655,2.0655
+B,2038,Crop benefits,Benefit,1.188089,1.188089
+B,2038,Livestock benefits,Benefit,1.935791,1.935791
+B,2038,Residual value,Benefit,0,0
+B,2039,Investment (excl. price contingency),Cost,0,0.0
+B,2039,Counterpart funding,Cost,0,0.0
+B,2039,O&M irrigation,Cost,0.315,-0.2835
+B,2039,O&M livestock services,Cost,0.22,-0.198
+B,2039,Post-project recurrent,Cost,0.35,-0.315
+B,2039,Equipment replacement,Cost,2.1,-1.89
+B,2039,Irrigation benefits,Benefit,2.0655,2.0655
+B,2039,Crop benefits,Benefit,1.069281,1.069281
+B,2039,Livestock benefits,Benefit,1.839001,1.839001
+B,2039,Residual value,Benefit,0,0
+B,2040,Investment (excl. price contingency),Cost,0,0.0
+B,2040,Counterpart funding,Cost,0,0.0
+B,2040,O&M irrigation,Cost,0.315,-0.2835
+B,2040,O&M livestock services,Cost,0.22,-0.198
+B,2040,Post-project recurrent,Cost,0.35,-0.315
+B,2040,Equipment replacement,Cost,0,0.0
+B,2040,Irrigation benefits,Benefit,2.0655,2.0655
+B,2040,Crop benefits,Benefit,0.962352,0.962352
+B,2040,Livestock benefits,Benefit,1.747051,1.747051
+B,2040,Residual value,Benefit,0,0
+B,2041,Investment (excl. price contingency),Cost,0,0.0
+B,2041,Counterpart funding,Cost,0,0.0
+B,2041,O&M irrigation,Cost,0.315,-0.2835
+B,2041,O&M livestock services,Cost,0.22,-0.198
+B,2041,Post-project recurrent,Cost,0.35,-0.315
+B,2041,Equipment replacement,Cost,0,0.0
+B,2041,Irrigation benefits,Benefit,2.0655,2.0655
+B,2041,Crop benefits,Benefit,0.866117,0.866117
+B,2041,Livestock benefits,Benefit,1.659699,1.659699
+B,2041,Residual value,Benefit,0,0
+B,2042,Investment (excl. price contingency),Cost,0,0.0
+B,2042,Counterpart funding,Cost,0,0.0
+B,2042,O&M irrigation,Cost,0.315,-0.2835
+B,2042,O&M livestock services,Cost,0.22,-0.198
+B,2042,Post-project recurrent,Cost,0.35,-0.315
+B,2042,Equipment replacement,Cost,0,0.0
+B,2042,Irrigation benefits,Benefit,2.0655,2.0655
+B,2042,Crop benefits,Benefit,0.779506,0.779506
+B,2042,Livestock benefits,Benefit,1.576714,1.576714
+B,2042,Residual value,Benefit,0,0
+B,2043,Investment (excl. price contingency),Cost,0,0.0
+B,2043,Counterpart funding,Cost,0,0.0
+B,2043,O&M irrigation,Cost,0.315,-0.2835
+B,2043,O&M livestock services,Cost,0.22,-0.198
+B,2043,Post-project recurrent,Cost,0.35,-0.315
+B,2043,Equipment replacement,Cost,0,0.0
+B,2043,Irrigation benefits,Benefit,2.0655,2.0655
+B,2043,Crop benefits,Benefit,0.701555,0.701555
+B,2043,Livestock benefits,Benefit,1.497878,1.497878
+B,2043,Residual value,Benefit,0,0
+B,2044,Investment (excl. price contingency),Cost,0,0.0
+B,2044,Counterpart funding,Cost,0,0.0
+B,2044,O&M irrigation,Cost,0.315,-0.2835
+B,2044,O&M livestock services,Cost,0.22,-0.198
+B,2044,Post-project recurrent,Cost,0.35,-0.315
+B,2044,Equipment replacement,Cost,0,0.0
+B,2044,Irrigation benefits,Benefit,2.0655,2.0655
+B,2044,Crop benefits,Benefit,0.631399,0.631399
+B,2044,Livestock benefits,Benefit,1.422984,1.422984
+B,2044,Residual value,Benefit,0,0
+B,2045,Investment (excl. price contingency),Cost,0,0.0
+B,2045,Counterpart funding,Cost,0,0.0
+B,2045,O&M irrigation,Cost,0.315,-0.2835
+B,2045,O&M livestock services,Cost,0.22,-0.198
+B,2045,Post-project recurrent,Cost,0.35,-0.315
+B,2045,Equipment replacement,Cost,0,0.0
+B,2045,Irrigation benefits,Benefit,2.0655,2.0655
+B,2045,Crop benefits,Benefit,0.56826,0.56826
+B,2045,Livestock benefits,Benefit,1.351835,1.351835
+B,2045,Residual value,Benefit,0,0
+B,2046,Investment (excl. price contingency),Cost,0,0.0
+B,2046,Counterpart funding,Cost,0,0.0
+B,2046,O&M irrigation,Cost,0.315,-0.2835
+B,2046,O&M livestock services,Cost,0.22,-0.198
+B,2046,Post-project recurrent,Cost,0.35,-0.315
+B,2046,Equipment replacement,Cost,0,0.0
+B,2046,Irrigation benefits,Benefit,2.0655,2.0655
+B,2046,Crop benefits,Benefit,0.511434,0.511434
+B,2046,Livestock benefits,Benefit,1.284243,1.284243
+B,2046,Residual value,Benefit,2.1,2.1
+C,2027,Investment (excl. price contingency),Cost,3.161063,-2.844957
+C,2027,Counterpart funding,Cost,0.3,-0.27
+C,2027,O&M irrigation,Cost,0,0.0
+C,2027,O&M livestock services,Cost,0,0.0
+C,2027,Post-project recurrent,Cost,0,0.0
+C,2027,Equipment replacement,Cost,0,0.0
+C,2027,Irrigation benefits,Benefit,0,0
+C,2027,Crop benefits,Benefit,0,0
+C,2027,Livestock benefits,Benefit,0,0
+C,2027,Residual value,Benefit,0,0
+C,2028,Investment (excl. price contingency),Cost,5.844626,-5.260163
+C,2028,Counterpart funding,Cost,0.3,-0.27
+C,2028,O&M irrigation,Cost,0,0.0
+C,2028,O&M livestock services,Cost,0,0.0
+C,2028,Post-project recurrent,Cost,0,0.0
+C,2028,Equipment replacement,Cost,0,0.0
+C,2028,Irrigation benefits,Benefit,0,0
+C,2028,Crop benefits,Benefit,0.081,0.081
+C,2028,Livestock benefits,Benefit,0.09625,0.09625
+C,2028,Residual value,Benefit,0,0
+C,2029,Investment (excl. price contingency),Cost,7.029795,-6.326815
+C,2029,Counterpart funding,Cost,0.3,-0.27
+C,2029,O&M irrigation,Cost,0.0525,-0.04725
+C,2029,O&M livestock services,Cost,0,0.0
+C,2029,Post-project recurrent,Cost,0,0.0
+C,2029,Equipment replacement,Cost,0,0.0
+C,2029,Irrigation benefits,Benefit,0.086063,0.086063
+C,2029,Crop benefits,Benefit,0.324,0.324
+C,2029,Livestock benefits,Benefit,0.385,0.385
+C,2029,Residual value,Benefit,0,0
+C,2030,Investment (excl. price contingency),Cost,6.152017,-5.536815
+C,2030,Counterpart funding,Cost,0.3,-0.27
+C,2030,O&M irrigation,Cost,0.105,-0.0945
+C,2030,O&M livestock services,Cost,0,0.0
+C,2030,Post-project recurrent,Cost,0,0.0
+C,2030,Equipment replacement,Cost,0,0.0
+C,2030,Irrigation benefits,Benefit,0.258188,0.258188
+C,2030,Crop benefits,Benefit,0.675,0.675
+C,2030,Livestock benefits,Benefit,0.78925,0.78925
+C,2030,Residual value,Benefit,0,0
+C,2031,Investment (excl. price contingency),Cost,1.5625,-1.40625
+C,2031,Counterpart funding,Cost,0.3,-0.27
+C,2031,O&M irrigation,Cost,0.1575,-0.14175
+C,2031,O&M livestock services,Cost,0,0.0
+C,2031,Post-project recurrent,Cost,0,0.0
+C,2031,Equipment replacement,Cost,0,0.0
+C,2031,Irrigation benefits,Benefit,0.516375,0.516375
+C,2031,Crop benefits,Benefit,1.053,1.053
+C,2031,Livestock benefits,Benefit,1.1935,1.1935
+C,2031,Residual value,Benefit,0,0
+C,2032,Investment (excl. price contingency),Cost,0,0.0
+C,2032,Counterpart funding,Cost,0,0.0
+C,2032,O&M irrigation,Cost,0.1575,-0.14175
+C,2032,O&M livestock services,Cost,0.11,-0.099
+C,2032,Post-project recurrent,Cost,0.18,-0.162
+C,2032,Equipment replacement,Cost,0,0.0
+C,2032,Irrigation benefits,Benefit,0.774563,0.774563
+C,2032,Crop benefits,Benefit,1.1178,1.1178
+C,2032,Livestock benefits,Benefit,1.3167,1.3167
+C,2032,Residual value,Benefit,0,0
+C,2033,Investment (excl. price contingency),Cost,0,0.0
+C,2033,Counterpart funding,Cost,0,0.0
+C,2033,O&M irrigation,Cost,0.1575,-0.14175
+C,2033,O&M livestock services,Cost,0.11,-0.099
+C,2033,Post-project recurrent,Cost,0.18,-0.162
+C,2033,Equipment replacement,Cost,0,0.0
+C,2033,Irrigation benefits,Benefit,0.946688,0.946688
+C,2033,Crop benefits,Benefit,1.00602,1.00602
+C,2033,Livestock benefits,Benefit,1.250865,1.250865
+C,2033,Residual value,Benefit,0,0
+C,2034,Investment (excl. price contingency),Cost,0,0.0
+C,2034,Counterpart funding,Cost,0,0.0
+C,2034,O&M irrigation,Cost,0.1575,-0.14175
+C,2034,O&M livestock services,Cost,0.11,-0.099
+C,2034,Post-project recurrent,Cost,0.18,-0.162
+C,2034,Equipment replacement,Cost,0,0.0
+C,2034,Irrigation benefits,Benefit,1.03275,1.03275
+C,2034,Crop benefits,Benefit,0.905418,0.905418
+C,2034,Livestock benefits,Benefit,1.188322,1.188322
+C,2034,Residual value,Benefit,0,0
+C,2035,Investment (excl. price contingency),Cost,0,0.0
+C,2035,Counterpart funding,Cost,0,0.0
+C,2035,O&M irrigation,Cost,0.1575,-0.14175
+C,2035,O&M livestock services,Cost,0.11,-0.099
+C,2035,Post-project recurrent,Cost,0.18,-0.162
+C,2035,Equipment replacement,Cost,0,0.0
+C,2035,Irrigation benefits,Benefit,1.03275,1.03275
+C,2035,Crop benefits,Benefit,0.814876,0.814876
+C,2035,Livestock benefits,Benefit,1.128906,1.128906
+C,2035,Residual value,Benefit,0,0
+C,2036,Investment (excl. price contingency),Cost,0,0.0
+C,2036,Counterpart funding,Cost,0,0.0
+C,2036,O&M irrigation,Cost,0.1575,-0.14175
+C,2036,O&M livestock services,Cost,0.11,-0.099
+C,2036,Post-project recurrent,Cost,0.18,-0.162
+C,2036,Equipment replacement,Cost,0,0.0
+C,2036,Irrigation benefits,Benefit,1.03275,1.03275
+C,2036,Crop benefits,Benefit,0.733389,0.733389
+C,2036,Livestock benefits,Benefit,1.07246,1.07246
+C,2036,Residual value,Benefit,0,0
+C,2037,Investment (excl. price contingency),Cost,0,0.0
+C,2037,Counterpart funding,Cost,0,0.0
+C,2037,O&M irrigation,Cost,0.1575,-0.14175
+C,2037,O&M livestock services,Cost,0.11,-0.099
+C,2037,Post-project recurrent,Cost,0.18,-0.162
+C,2037,Equipment replacement,Cost,0,0.0
+C,2037,Irrigation benefits,Benefit,1.03275,1.03275
+C,2037,Crop benefits,Benefit,0.66005,0.66005
+C,2037,Livestock benefits,Benefit,1.018837,1.018837
+C,2037,Residual value,Benefit,0,0
+C,2038,Investment (excl. price contingency),Cost,0,0.0
+C,2038,Counterpart funding,Cost,0,0.0
+C,2038,O&M irrigation,Cost,0.1575,-0.14175
+C,2038,O&M livestock services,Cost,0.11,-0.099
+C,2038,Post-project recurrent,Cost,0.18,-0.162
+C,2038,Equipment replacement,Cost,0,0.0
+C,2038,Irrigation benefits,Benefit,1.03275,1.03275
+C,2038,Crop benefits,Benefit,0.594045,0.594045
+C,2038,Livestock benefits,Benefit,0.967895,0.967895
+C,2038,Residual value,Benefit,0,0
+C,2039,Investment (excl. price contingency),Cost,0,0.0
+C,2039,Counterpart funding,Cost,0,0.0
+C,2039,O&M irrigation,Cost,0.1575,-0.14175
+C,2039,O&M livestock services,Cost,0.11,-0.099
+C,2039,Post-project recurrent,Cost,0.18,-0.162
+C,2039,Equipment replacement,Cost,1.05,-0.945
+C,2039,Irrigation benefits,Benefit,1.03275,1.03275
+C,2039,Crop benefits,Benefit,0.53464,0.53464
+C,2039,Livestock benefits,Benefit,0.919501,0.919501
+C,2039,Residual value,Benefit,0,0
+C,2040,Investment (excl. price contingency),Cost,0,0.0
+C,2040,Counterpart funding,Cost,0,0.0
+C,2040,O&M irrigation,Cost,0.1575,-0.14175
+C,2040,O&M livestock services,Cost,0.11,-0.099
+C,2040,Post-project recurrent,Cost,0.18,-0.162
+C,2040,Equipment replacement,Cost,0,0.0
+C,2040,Irrigation benefits,Benefit,1.03275,1.03275
+C,2040,Crop benefits,Benefit,0.481176,0.481176
+C,2040,Livestock benefits,Benefit,0.873526,0.873526
+C,2040,Residual value,Benefit,0,0
+C,2041,Investment (excl. price contingency),Cost,0,0.0
+C,2041,Counterpart funding,Cost,0,0.0
+C,2041,O&M irrigation,Cost,0.1575,-0.14175
+C,2041,O&M livestock services,Cost,0.11,-0.099
+C,2041,Post-project recurrent,Cost,0.18,-0.162
+C,2041,Equipment replacement,Cost,0,0.0
+C,2041,Irrigation benefits,Benefit,1.03275,1.03275
+C,2041,Crop benefits,Benefit,0.433059,0.433059
+C,2041,Livestock benefits,Benefit,0.829849,0.829849
+C,2041,Residual value,Benefit,0,0
+C,2042,Investment (excl. price contingency),Cost,0,0.0
+C,2042,Counterpart funding,Cost,0,0.0
+C,2042,O&M irrigation,Cost,0.1575,-0.14175
+C,2042,O&M livestock services,Cost,0.11,-0.099
+C,2042,Post-project recurrent,Cost,0.18,-0.162
+C,2042,Equipment replacement,Cost,0,0.0
+C,2042,Irrigation benefits,Benefit,1.03275,1.03275
+C,2042,Crop benefits,Benefit,0.389753,0.389753
+C,2042,Livestock benefits,Benefit,0.788357,0.788357
+C,2042,Residual value,Benefit,0,0
+C,2043,Investment (excl. price contingency),Cost,0,0.0
+C,2043,Counterpart funding,Cost,0,0.0
+C,2043,O&M irrigation,Cost,0.1575,-0.14175
+C,2043,O&M livestock services,Cost,0.11,-0.099
+C,2043,Post-project recurrent,Cost,0.18,-0.162
+C,2043,Equipment replacement,Cost,0,0.0
+C,2043,Irrigation benefits,Benefit,1.03275,1.03275
+C,2043,Crop benefits,Benefit,0.350777,0.350777
+C,2043,Livestock benefits,Benefit,0.748939,0.748939
+C,2043,Residual value,Benefit,0,0
+C,2044,Investment (excl. price contingency),Cost,0,0.0
+C,2044,Counterpart funding,Cost,0,0.0
+C,2044,O&M irrigation,Cost,0.1575,-0.14175
+C,2044,O&M livestock services,Cost,0.11,-0.099
+C,2044,Post-project recurrent,Cost,0.18,-0.162
+C,2044,Equipment replacement,Cost,0,0.0
+C,2044,Irrigation benefits,Benefit,1.03275,1.03275
+C,2044,Crop benefits,Benefit,0.3157,0.3157
+C,2044,Livestock benefits,Benefit,0.711492,0.711492
+C,2044,Residual value,Benefit,0,0
+C,2045,Investment (excl. price contingency),Cost,0,0.0
+C,2045,Counterpart funding,Cost,0,0.0
+C,2045,O&M irrigation,Cost,0.1575,-0.14175
+C,2045,O&M livestock services,Cost,0.11,-0.099
+C,2045,Post-project recurrent,Cost,0.18,-0.162
+C,2045,Equipment replacement,Cost,0,0.0
+C,2045,Irrigation benefits,Benefit,1.03275,1.03275
+C,2045,Crop benefits,Benefit,0.28413,0.28413
+C,2045,Livestock benefits,Benefit,0.675918,0.675918
+C,2045,Residual value,Benefit,0,0
+C,2046,Investment (excl. price contingency),Cost,0,0.0
+C,2046,Counterpart funding,Cost,0,0.0
+C,2046,O&M irrigation,Cost,0.1575,-0.14175
+C,2046,O&M livestock services,Cost,0.11,-0.099
+C,2046,Post-project recurrent,Cost,0.18,-0.162
+C,2046,Equipment replacement,Cost,0,0.0
+C,2046,Irrigation benefits,Benefit,1.03275,1.03275
+C,2046,Crop benefits,Benefit,0.255717,0.255717
+C,2046,Livestock benefits,Benefit,0.642122,0.642122
+C,2046,Residual value,Benefit,1.05,1.05

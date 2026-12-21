@@ -9,6 +9,7 @@ python3 scripts/export_assumptions.py
 python3 scripts/extract_figures.py
 python3 scripts/charts.py
 python3 scripts/build_docs.py
+python3 scripts/build_powerbi.py
 bash verification/render.sh
 if [ -f verification/independent_check.py ]; then python3 verification/independent_check.py; fi
 if [ -f verification/consistency_check.py ]; then python3 verification/consistency_check.py; fi

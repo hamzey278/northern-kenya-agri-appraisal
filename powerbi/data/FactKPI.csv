@@ -1,0 +1,11 @@
+KPI,Unit,EOPTarget,TargetToDate,ActualToDate,Achievement,RAG,ProgressVsEOP,DataStatus
+Crop HH receiving matching grants,HH,23000,5400,4350,0.805556,Amber,0.18913,SIMULATED
+Irrigation works progress (value certified / total works),%,1,0.2,0.105,0.525,Red,0.105,SIMULATED
+Pastoral HH receiving animal-health/fodder services,HH,36000,9000,10800,1.2,Green,0.3,SIMULATED
+Farmers completing FFS,number,20000,5000,3950,0.79,Amber,0.1975,SIMULATED
+Staff and CAHWs trained,number,800,200,205,1.025,Green,0.25625,SIMULATED
+Irrigation schemes with approved designs and ESIA,number,18,10,6,0.6,Red,0.333333,SIMULATED
+WUAs registered,number,18,6,3,0.5,Red,0.166667,SIMULATED
+Grievances resolved within 30 days,%,0.9,0.9,0.74,0.822222,Amber,0.822222,SIMULATED
+Women among registered beneficiaries,%,0.4,0.4,0.36,0.9,Green,0.9,SIMULATED
+Baseline survey completed,number,1,1,1,1,Green,1,SIMULATED

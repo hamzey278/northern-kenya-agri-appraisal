@@ -1,0 +1,14 @@
+Level,Indicator,Unit,Baseline,BaselineSource,Y1,Y2,Y3,Y4,Y5,MeansOfVerification
+PDO,Pastoral and farming households with increased net income (>= 20% over baseline),% of beneficiaries,0,By definition,-,-,0.3,0.45,0.55,Baseline/midline/endline household survey
+PDO,Average yield of cereals on supported irrigated land,t/ha/season,TBD,"Baseline survey Q1-Q3 (rain-fed reference about 2.7 t/ha, unverified S29)",-,-,3.2,3.6,4,Crop-cut surveys
+PDO,Households with acceptable Food Consumption Score,% of beneficiary HH,TBD,Baseline survey (WFP FCS method),-,-,Baseline +5 pp,Baseline +8 pp,Baseline +10 pp,Household survey
+PDO,Annual livestock mortality in supported herds,% of TLU,TBD,Baseline survey and county vet records,-,-,Baseline -2 pp,Baseline -3 pp,Baseline -4 pp,Herd survey
+PDO,Direct beneficiary households (of which women-headed or women-registered >= 40%),HH (cumulative),0,New project,8000,24000,42000,59000,59000,Beneficiary registry
+IR,Area under functioning irrigation,ha (cumulative),0,New and rehabilitated schemes,0,637.5,1530,2295,2295,"Engineer certificates, WUA records"
+IR,Irrigation schemes completed (new + rehabilitated),number (cumulative),0,,0,5,12,18,18,Completion certificates
+IR,WUAs registered with O&M plan and fee collection,number (cumulative),0,,0,5,12,18,18,WUA registry
+IR,Crop households receiving matching grants,HH (cumulative),0,,3000,9000,16000,23000,23000,Grant MIS
+IR,Pastoral households receiving animal-health and fodder services,HH (cumulative),0,,5000,15000,26000,36000,36000,County vet MIS
+IR,Farmers completing farmer field school,number (cumulative),0,,3000,8000,13000,17000,20000,FFS registers
+IR,Grievances resolved within 30 days,%,n/a,,0.9,0.9,0.9,0.9,0.9,GRM log
+IR,County O&M budget commitment letters received,number of counties,0,,-,2,5,5,5,County budgets

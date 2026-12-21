@@ -1,0 +1,28 @@
+SortOrder,Scenario,OptionKey,ENPVUSDm,EIRR
+1,Base case,A,-24.936438,
+1,Base case,B,-5.889453,0.069116
+1,Base case,C,-3.104635,0.067634
+2,Costs +20%,A,-32.990834,
+2,Costs +20%,B,-13.702175,0.037045
+2,Costs +20%,C,-7.050493,0.035603
+3,Benefits -20%,A,-28.003546,
+3,Benefits -20%,B,-12.524284,0.030142
+3,Benefits -20%,C,-6.429566,0.028706
+4,1-year delay,A,-26.661962,
+4,1-year delay,B,-9.526923,0.054179
+4,1-year delay,C,-4.948956,0.052688
+5,2-year delay,A,-28.234516,
+5,2-year delay,B,-12.850526,0.04191
+5,2-year delay,C,-6.634017,0.040399
+6,Severe drought year,A,-25.63599,
+6,Severe drought year,B,-7.64882,0.060247
+6,Severe drought year,C,-3.984319,0.058832
+7,"Combined downside (costs +20%, benefits -20%, 1-yr delay, drought)",A,-38.010659,
+7,"Combined downside (costs +20%, benefits -20%, 1-yr delay, drought)",B,-24.760295,
+7,"Combined downside (costs +20%, benefits -20%, 1-yr delay, drought)",C,-12.618171,
+8,Low discount rate,A,-23.442604,
+8,Low discount rate,B,2.344455,0.069116
+8,Low discount rate,C,0.987278,0.067634
+9,High discount rate,A,-25.04775,
+9,High discount rate,B,-8.453048,0.069116
+9,High discount rate,C,-4.376551,0.067634

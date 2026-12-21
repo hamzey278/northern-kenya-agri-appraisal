@@ -31,6 +31,7 @@
 | 4 | Quarterly Monitoring Report, Q6 (5 pp, SIMULATED) | `docs/04_Quarterly_Monitoring_Report_Q6.docx` (+ PDF) |
 | | Financial model (single source of truth) | `model.xlsx`: 12 sheets, 5,601 live formulas |
 | | Research, critique, inputs, plan | `research/sources.md`, `issues-log.md`, `assumptions.csv`, `PLAN.md` |
+| | Power BI pack: 16 star-schema tables, about 40 DAX measures, theme, five-page build guide and previews | `powerbi/` (see `powerbi/README.md`) |
 | | Verification | `verification/VERIFICATION.md` |
 
 ## Methods
@@ -40,8 +41,9 @@
 - **Sensitivity.** Scenarios cover costs +20%, benefits −20%, 1- and 2-year delays, a severe drought year, a combined downside, and 6% and 12% discount rates. Every scenario recomputes the full 20-year stream with live formulas.
 - **Affordability.** A debt-service schedule on indicative blend-type terms, the grant element, a KES depreciation stress test, and the post-project recurrent burden, set against Kenya's high debt-distress rating.
 - **Delivery.** RACI matrix, staffing, procurement plan, stage gates, a results framework whose targets are formulas from the phasing inputs, a risk register (16 risks, inherent and residual), and a red/amber/green (RAG) dashboard.
+- **Power BI.** The same figures feed a Power BI pack: a star schema, DAX measures with a live discount-rate slider, and a colour-blind-checked theme. A `.pbix` is not included because Power BI Desktop is Windows-only and could not be tested here.
 - **Reproducible pipeline.** `params.py` builds `model.xlsx`, which LibreOffice recalculates. `figures.json` is extracted from the recalculated workbook and feeds both the charts and the documents. Two scripted checks follow. Run `./run_all.sh` to repeat the whole sequence.
-- **Verification.** Zero formula errors. An independent Python recomputation matches the workbook on 72/72 checks. A 200-point consistency and labelling check passes, and a mutation test showed the checker catches a wrong figure. Every page was rendered to PDF and inspected.
+- **Verification.** Zero formula errors. An independent Python recomputation matches the workbook on 72/72 checks. A 238-point consistency and labelling check passes (including the Power BI data), and a mutation test showed the checker catches a wrong figure. Every page was rendered to PDF and inspected.
 
 ## Limitations
 

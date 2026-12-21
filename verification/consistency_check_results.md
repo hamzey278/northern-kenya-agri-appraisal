@@ -223,5 +223,22 @@
 | [IMP] all cited source IDs exist in sources.md (0 cited) | PASS |  |
 | [MON] all cited source IDs exist in sources.md (0 cited) | PASS |  |
 | concept-note.md unchanged since freeze | PASS | 0f70ad0f5f05 |
+| [PBI] every monitoring actual row has DataStatus SIMULATED | PASS |  |
+| [PBI] KPI and procurement rows labelled SIMULATED | PASS |  |
+| [PBI] ENPV A at 10% recomputed from CSV matches model | PASS | -24.9364 |
+| [PBI] ENPV A at 6% recomputed from CSV matches model | PASS | -23.4426 |
+| [PBI] ENPV B at 10% recomputed from CSV matches model | PASS | -5.8895 |
+| [PBI] ENPV B at 6% recomputed from CSV matches model | PASS | 2.3445 |
+| [PBI] ENPV C at 10% recomputed from CSV matches model | PASS | -3.1046 |
+| [PBI] ENPV C at 6% recomputed from CSV matches model | PASS | 0.9873 |
+| [PBI] FactResults ENPV B matches model | PASS |  |
+| [PBI] absorption recomputed from CSV matches dashboard | PASS | 0.7709 |
+| [PBI] preview page1_appraisal_overview.png exists | PASS |  |
+| [PBI] preview page2_sensitivity_cashflow.png exists | PASS |  |
+| [PBI] preview page3_monitoring_q6.png exists | PASS |  |
+| [PBI] preview page4_risk_procurement.png exists | PASS |  |
+| [PBI] preview page5_implementation_schedule.png exists | PASS |  |
+| [PBI] theme.json has 8 data colours and RAG colours | PASS |  |
+| [PBI] README carries disclaimer and SIMULATED notice | PASS |  |
 
-**221 of 221 checks passed.**
+**238 of 238 checks passed.**

@@ -1,0 +1,122 @@
+// =====================================================================================
+// DAX measures for the Northern Kenya Appraisal Power BI report
+// Independent portfolio case study - not an approved or funded World Bank project.
+// Create an empty table called "Measures" (Home > Enter data > Load) and add each
+// measure below with Modeling > New measure. Load relationships as in powerbi/README.md.
+// All monitoring actuals are SIMULATED.
+// =====================================================================================
+
+// ---------- Discount rate (What-if parameter) ----------
+// Modeling > New parameter > Numeric range: name "Discount Rate", 0.04 to 0.14, step 0.01,
+// default 0.10. Power BI then creates the table 'Discount Rate' with the measure below.
+Discount Rate Value = SELECTEDVALUE ( 'Discount Rate'[Discount Rate], 0.10 )
+
+// ---------- Appraisal: recomputed live from the cash flow ----------
+// The model discounts project year 1 by one full period (Excel NPV convention).
+PV Benefits =
+VAR r = [Discount Rate Value]
+RETURN
+    SUMX (
+        FILTER ( FactCashFlow, FactCashFlow[Type] = "Benefit" ),
+        FactCashFlow[EconomicNetUSDm] / ( 1 + r ) ^ RELATED ( DimYear[ProjectYear] )
+    )
+
+PV Costs =
+VAR r = [Discount Rate Value]
+RETURN
+    - SUMX (
+        FILTER ( FactCashFlow, FactCashFlow[Type] = "Cost" ),
+        FactCashFlow[EconomicNetUSDm] / ( 1 + r ) ^ RELATED ( DimYear[ProjectYear] )
+    )
+
+ENPV = [PV Benefits] - [PV Costs]
+
+BCR = DIVIDE ( [PV Benefits], [PV Costs] )
+
+Passes Hurdle = IF ( [ENPV] >= 0, "Passes", "Fails" )
+
+Net Economic Flow = SUM ( FactCashFlow[EconomicNetUSDm] )
+
+Cumulative Net Flow =
+VAR y = MAX ( DimYear[Year] )
+RETURN
+    CALCULATE ( [Net Economic Flow], DimYear[Year] <= y, REMOVEFILTERS ( DimYear ) )
+
+// Check measure: at a 10% rate, ENPV must equal the workbook value in FactResults.
+ENPV Model (10%) = SUM ( FactResults[ENPV10USDm] )
+ENPV Check Difference = [ENPV] - [ENPV Model (10%)]
+
+// EIRR is read from the model (Excel IRR); DAX has no IRR over a calculated stream.
+EIRR (Model) = MAX ( FactResults[EIRR] )
+
+// ---------- Budget ----------
+Budget USDm = SUM ( FactBudget[USDm] )
+Budget Share = DIVIDE ( [Budget USDm], CALCULATE ( [Budget USDm], REMOVEFILTERS ( DimComponent ) ) )
+
+// ---------- Sensitivity ----------
+Scenario ENPV = SUM ( FactSensitivity[ENPVUSDm] )
+Scenario ENPV Change =
+[Scenario ENPV]
+    - CALCULATE ( [Scenario ENPV], FactSensitivity[Scenario] = "Base case", REMOVEFILTERS ( FactSensitivity[Scenario], FactSensitivity[SortOrder] ) )
+
+// ---------- Monitoring (SIMULATED) ----------
+Planned USDm = SUM ( FactMonitoring[PlannedUSDm] )
+Actual USDm (SIMULATED) =
+CALCULATE ( SUM ( FactMonitoring[ActualUSDm] ), FactMonitoring[DataStatus] = "SIMULATED" )
+
+Planned To Date USDm =
+CALCULATE ( [Planned USDm], DimQuarter[QuarterKey] <= 6 )
+
+Absorption (SIMULATED) = DIVIDE ( [Actual USDm (SIMULATED)], [Planned To Date USDm] )
+
+Absorption RAG =
+VAR a = [Absorption (SIMULATED)]
+RETURN
+    SWITCH ( TRUE (), ISBLANK ( a ), BLANK (), a >= 0.9, "Green", a >= 0.7, "Amber", "Red" )
+
+// Hex colour for conditional formatting: Format > Data colors > fx > Field value > this measure
+Absorption RAG Colour =
+SWITCH ( [Absorption RAG], "Green", "#0aac23", "Amber", "#fbb315", "Red", "#dc3c3d" )
+
+Cumulative Planned USDm =
+VAR q = MAX ( DimQuarter[QuarterKey] )
+RETURN
+    CALCULATE ( [Planned USDm], DimQuarter[QuarterKey] <= q, REMOVEFILTERS ( DimQuarter ) )
+
+Cumulative Actual USDm (SIMULATED) =
+VAR q = MAX ( DimQuarter[QuarterKey] )
+RETURN
+    IF (
+        q <= 6,
+        CALCULATE ( [Actual USDm (SIMULATED)], DimQuarter[QuarterKey] <= q, REMOVEFILTERS ( DimQuarter ) )
+    )
+
+Variance USDm (SIMULATED) = [Actual USDm (SIMULATED)] - [Planned To Date USDm]
+
+Loan Disbursed Share (SIMULATED) =
+DIVIDE ( CALCULATE ( [Actual USDm (SIMULATED)], REMOVEFILTERS ( DimComponent ) ), 50 )
+
+Time Elapsed Share = DIVIDE ( 6, 20 )
+
+// ---------- KPIs (SIMULATED) ----------
+KPI Count Red = CALCULATE ( COUNTROWS ( FactKPI ), FactKPI[RAG] = "Red" )
+KPI Count Amber = CALCULATE ( COUNTROWS ( FactKPI ), FactKPI[RAG] = "Amber" )
+KPI Count Green = CALCULATE ( COUNTROWS ( FactKPI ), FactKPI[RAG] = "Green" )
+KPI RAG Summary = [KPI Count Red] & " / " & [KPI Count Amber] & " / " & [KPI Count Green]
+KPI Achievement = AVERAGE ( FactKPI[Achievement] )
+KPI RAG Colour =
+SWITCH ( SELECTEDVALUE ( FactKPI[RAG] ), "Green", "#0aac23", "Amber", "#fbb315", "Red", "#dc3c3d" )
+
+// ---------- Procurement (SIMULATED) ----------
+Packages Delayed 2Q Plus = CALCULATE ( COUNTROWS ( FactProcurement ), FactProcurement[DelayQuarters] >= 2 )
+Packages Total = COUNTROWS ( FactProcurement )
+Average Delay Quarters = AVERAGE ( FactProcurement[DelayQuarters] )
+
+// ---------- Risk ----------
+Risks High Inherent = CALCULATE ( COUNTROWS ( FactRisk ), FactRisk[InherentScore] >= 15 )
+Average Risk Reduction =
+AVERAGEX ( FactRisk, DIVIDE ( FactRisk[InherentScore] - FactRisk[ResidualScore], FactRisk[InherentScore] ) )
+
+// ---------- Labels for card subtitles ----------
+Simulated Label = "SIMULATED monitoring data - not real observations"
+Disclaimer Label = "Independent portfolio case study - not an approved or funded World Bank project"

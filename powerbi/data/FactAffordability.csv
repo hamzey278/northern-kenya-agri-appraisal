@@ -1,0 +1,7 @@
+Measure,Value,Unit,Label
+Peak annual debt service,3.5,USD m,ASSUMPTION (2% rate)
+Peak debt service in KES,0.45535,KES bn,SOURCED FX rate
+Peak debt service after 15% KES depreciation,0.523652,KES bn,Stress test
+Total interest,13.092263,USD m,ASSUMPTION
+Grant element,0.512633,share,ASSUMPTION
+Recurrent cost from year 6,0.885,USD m per year,ASSUMPTION

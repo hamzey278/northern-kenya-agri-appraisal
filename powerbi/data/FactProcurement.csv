@@ -1,0 +1,11 @@
+Package,Method,EstCostUSDm,PlannedAwardQ,ActualOrForecastAwardQ,DelayQuarters,Status,DelayFlag,DataStatus
+"Irrigation works batch 1, lot 1 (Isiolo, Marsabit)",Open national competitive,1.6,4,5,1,Awarded,Amber,SIMULATED
+"Irrigation works batch 1, lot 2 (Turkana, Mandera)",Open national competitive,1.4,4,7,3,Re-tendered (no responsive bids; insecurity),Red,SIMULATED
+"Design & supervision consultant, batch 1-2",QCBS,0.9,2,3,1,Contract signed,Amber,SIMULATED
+Vaccines and cold-chain equipment,Framework / RFQ,0.8,2,2,0,Delivered,Green,SIMULATED
+Fodder seed and storage kits,RFQ,0.4,3,4,1,Delivered,Amber,SIMULATED
+Matching-grant digital payment agent,QCBS,0.3,3,5,2,Contract signed,Red,SIMULATED
+Third-party monitoring agent,QCBS,0.6,3,6,3,Under evaluation,Red,SIMULATED
+Baseline survey firm,CQS,0.25,1,2,1,Completed,Amber,SIMULATED
+PCU vehicles (6),RFQ,0.35,1,1,0,Delivered,Green,SIMULATED
+Irrigation feasibility batch 2,QCBS,0.5,5,7,2,Forecast,Red,SIMULATED
