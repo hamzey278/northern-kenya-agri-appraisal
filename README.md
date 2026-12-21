@@ -54,17 +54,6 @@
 5. **Monitoring data are synthetic.** Food security, nutrition, conflict and avoided humanitarian costs are not valued.
 6. **Rendering was checked in LibreOffice only.** Word may paginate slightly differently.
 
-## Interview questions to prepare for
-
-1. Why did you recommend *redesign* rather than *finance with conditions* or *reject*, and what evidence would change your recommendation?
-2. How did you choose the 10% discount rate and the 20-year period? What happens to your decision if Treasury's official EOCK is 8%?
-3. Each component of Option B has a BCR above 1, yet the project's BCR is 0.85. Explain why, and what you would do about it.
-4. How did you test the USD 750k-per-scheme and USD 2,000-per-farmer unit costs without a command area or a cost breakdown?
-5. How would you avoid duplicating DRIVE and FLLoCA in the same counties while still serving pastoralists?
-6. Kenya is at high risk of debt distress. Is a concessional credit with a grant element of about 50% still justified here? What would you ask Treasury?
-7. In the Q6 report, physical progress runs ahead of financial progress overall, while irrigation lags badly. Talk me through your corrective actions and when you would trigger a reallocation.
-8. Which of your inputs are you least confident in, how did you label them, and how would you verify them in the first 90 days?
-
 ## Reproduce
 
 ```bash
